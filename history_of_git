@@ -1,0 +1,221 @@
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$ git init
+Reinitialized existing Git repository in C:/HomeWorkGit/.git/
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$ git add .
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$ git status
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   text2.txt
+
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$ git config --global user.email "n1kolaevna2019@yandex.ru"
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$ git config --global user.name "Alex1Konn"
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$ git commit -m "инит коммит"
+[master 3514607] инит коммит
+ 1 file changed, 1 insertion(+)
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$ git remote add origin https://github.com/Alex1Konn/HWto29march
+error: remote origin already exists.
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$ git зpush -u origin master
+git: 'зpush' is not a git command. See 'git --help'.
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$ git push -u origin master
+info: please complete authentication in your browser...
+Enumerating objects: 6, done.
+Counting objects: 100% (6/6), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (6/6), 498 bytes | 166.00 KiB/s, done.
+Total 6 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+remote:
+remote: Create a pull request for 'master' on GitHub by visiting:
+remote:      https://github.com/Alex1Konn/HWto29march/pull/new/master
+remote:
+To https://github.com/Alex1Konn/HWto29march
+ * [new branch]      master -> master
+branch 'master' set up to track 'origin/master'.
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$ git add .
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$ git commit -m "добавление подпапки"
+[master 8d32ff1] добавление подпапки
+ 1 file changed, 1 insertion(+)
+ create mode 100644 NewFolder/text3.txt
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$ git status
+On branch master
+Your branch is ahead of 'origin/master' by 1 commit.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$ ^C
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$ git push origin master
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (4/4), 401 bytes | 200.00 KiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Alex1Konn/HWto29march
+   3514607..8d32ff1  master -> master
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$ git status
+On branch master
+Your branch is up to date with 'origin/master'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   NewFolder/text3.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$ git checkout -- NewFolder/text3.txt
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$ git status
+On branch master
+Your branch is up to date with 'origin/master'.
+
+nothing to commit, working tree clean
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$ git add NewFolder/text3.txt
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$ git status
+On branch master
+Your branch is up to date with 'origin/master'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   NewFolder/text3.txt
+
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$ git reset HEAD NewFolder/text3.txt
+Unstaged changes after reset:
+M       NewFolder/text3.txt
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$ git status
+On branch master
+Your branch is up to date with 'origin/master'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   NewFolder/text3.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$ init commit "новая строка для задания 10"
+bash: init: command not found
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$ init commit -m "новая строка для задания 10"
+bash: init: command not found
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$ git commit -m "комит для отмены"
+On branch master
+Your branch is up to date with 'origin/master'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   NewFolder/text3.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$ git log -1 --oneline
+8d32ff1 (HEAD -> master, origin/master) добавление подпапки
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$ git revert HEAD
+error: Your local changes to the following files would be overwritten by merge:
+        NewFolder/text3.txt
+Please commit your changes or stash them before you merge.
+Aborting
+fatal: revert failed
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$ git revert HEAD --no-edit
+error: Your local changes to the following files would be overwritten by merge:
+        NewFolder/text3.txt
+Please commit your changes or stash them before you merge.
+Aborting
+fatal: revert failed
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$ git log -2 --oneline
+8d32ff1 (HEAD -> master, origin/master) добавление подпапки
+3514607 инит коммит
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$ git reset --hard 8d32ff1
+HEAD is now at 8d32ff1 добавление подпапки
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$ git log --oneline -3
+8d32ff1 (HEAD -> master, origin/master) добавление подпапки
+3514607 инит коммит
+c14b5f8 first commit
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$ gitstatus
+bash: gitstatus: command not found
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$ git add NewFolder/text3.txt
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$ git commit --amend -m "новое сообщение,последний коммит"
+[master 5723568] новое сообщение,последний коммит
+ Date: Fri Mar 27 16:15:44 2026 +0400
+ 1 file changed, 3 insertions(+)
+ create mode 100644 NewFolder/text3.txt
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$ git log -1 --stat
+commit 5723568d72844628eab89d4b0de0c836e37ea3d0 (HEAD -> master)
+Author: Alex1Konn <n1kolaevna2019@yandex.ru>
+Date:   Fri Mar 27 16:15:44 2026 +0400
+
+    новое сообщение,последний коммит
+
+ NewFolder/text3.txt | 3 +++
+ 1 file changed, 3 insertions(+)
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$ git зpush -u origin master
+git: 'зpush' is not a git command. See 'git --help'.
+
+alexandra.konnova@ILWS00305 MINGW64 /c/HomeWorkGit (master)
+$
